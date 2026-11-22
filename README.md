@@ -9,5 +9,6 @@ Die Browserbasierte Web-App ​Cropper erkennt die Randfarbe und schneidet das B
 
 **​Automatische Randerkennung:** Nutzt den Pixel oben links (0,0) als Referenz für den einfarbigen Rand.
 
-**​Export der zugeschnittenen Bilder**: Als Dateiname_cropped ins Download-Verzeichnis. 
+**​Export der zugeschnittenen Bilder**: Als Dateiname_cropped ins Download-Verzeichnis.
+
 <mark>Funktioniert nur für streng einfarbige Ränder!</mark>
